@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-1: #040a12;
+  --bg-2: #0b1f2e;
+  --line: rgba(154, 209, 212, 0.2);
+  --text-main: #eaf4f4;
+  --text-muted: #9ad1d4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 18% 18%, rgba(42, 157, 143, 0.22), transparent 38%),
+    radial-gradient(circle at 82% 76%, rgba(255, 159, 28, 0.18), transparent 34%),
+    linear-gradient(140deg, var(--bg-1), var(--bg-2));
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  background: rgba(9, 22, 37, 0.8);
+  backdrop-filter: blur(8px);
+}

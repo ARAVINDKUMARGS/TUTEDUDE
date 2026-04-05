@@ -1,0 +1,17 @@
+{
+  "profiles": {
+    "18047a7e-db7a-417e-ab93-8c4d293e9b96": {
+      "clientId": "18047a7e-db7a-417e-ab93-8c4d293e9b96",
+      "name": "Comet-453",
+      "color": "#00b4d8",
+      "updatedAt": 1775402622695
+    },
+    "c5625b4b-4477-4e4e-b2c3-0b07bea3748e": {
+      "clientId": "c5625b4b-4477-4e4e-b2c3-0b07bea3748e",
+      "name": "Lunar-922",
+      "color": "#1a40ff",
+      "updatedAt": 1775403182264
+    }
+  },
+  "messagesByRoom": {}
+}
